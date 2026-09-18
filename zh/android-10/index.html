@@ -938,15 +938,15 @@
 <p class="admonition-title">提示</p>
 <p>使用 Android 11 或以上？ <a href="../android-11/">Android 11</a> 指南更加方便。</p>
 </div>
-<p>在 Android 10 和更早版本上，必须先在 USB 模式中启用 ADB。 然后你可以切换到<a href="https://developer.android.com/tools/adb#wireless">网络或TCP/IP模式</a>。 在 USB 模式中使用 ADB 需要计算机。</p>
-<p>将 Android 设备连接到 PC 并切换到 TCP/IP 模式是一个一次性过程。 <strong>但你需要在每次重启后重复</strong>。</p>
+<p>在 Android 10 和更早版本上，必须先在 USB 模式中启用 ADB。然后你可以切换到<a href="https://developer.android.com/tools/adb#wireless">网络或TCP/IP模式</a>。在 USB 模式中使用 ADB 需要计算机。</p>
+<p>将 Android 设备连接到 PC 并切换到 TCP/IP 模式是一个一次性过程。<strong>但你需要在每次重启后重复</strong>。</p>
 <div class="admonition note">
 <p class="admonition-title">说明</p>
 <p>在继续操作之前，请确保您已启用 <a href="../dev-opts/">开发者选项</a>。</p>
 </div>
 <p>某些设备 (通常是自定义ROM) 在 <strong>Network 上有 ADB</strong> 或 <strong>无线调试</strong> 设置可在开发者选项中使用：</p>
 <p><img alt="ADB 开发者选项" class="media" src="../../img/adb-in-dev-opts.webp" /></p>
-<p>在这种情况下，您不需要将设备连接到 PC。 只需在开发者选项中启用 ADB TCP/IP 模式。</p>
+<p>在这种情况下，您不需要将设备连接到 PC。只需在开发者选项中启用 ADB TCP/IP 模式。</p>
 <p>对于仅在 Develop Options 中使用 ADB USB 模式设置的其他设备，请遵循下面的说明。</p>
 <h2 id="tcp-ip">启用 TCP/IP<a class="headerlink" href="#tcp-ip" title="Permanent link">&para;</a></h2>
 <ul>
@@ -959,12 +959,12 @@
 <li>
 <p>在 PC 上，打开终端窗口 (或在 Windows 上的命令提示) 然后运行：</p>
 <p><code>adb tcpip 5555</code></p>
-<p>其中 <code>5555</code> 是您希望在 TCP/IP 模式下启动 ADB 守护进程（<code>adbd</code>）的端口号。 您稍后将使用此端口号。</p>
+<p>其中 <code>5555</code> 是您希望在 TCP/IP 模式下启动 ADB 守护进程（<code>adbd</code>）的端口号。您稍后将使用此端口号。</p>
 </li>
 </ul>
 <div class="admonition tip">
 <p class="admonition-title">提示</p>
-<p>您必须在计算机上安装 <code>adb</code> 可执行文件才能运行上述命令。 如果不是，这里是官方的 <a href="https://developer.android.com/studio/releases/platform-tools#downloads">下载链接</a>。</p>
+<p>您必须在计算机上安装 <code>adb</code> 可执行文件才能运行上述命令。如果不是，这里是官方的 <a href="https://developer.android.com/studio/releases/platform-tools#downloads">下载链接</a>。</p>
 </div>
 <p>一旦这些步骤完成，TCP/IP (无线调试) 应启用。</p>
 <h3 id="tcp-ip-verify">验证 (可选)<a class="headerlink" href="#tcp-ip-verify" title="Permanent link">&para;</a></h3>
@@ -1006,7 +1006,7 @@
 
 <div class="admonition note">
 <p class="admonition-title">说明</p>
-<p>您应该在开发者选项中保留启用的 <strong>USB 调试</strong> 。 禁用 ADB 将断开应用程序与 ADB 的连接。</p>
+<p>您应该在开发者选项中保留启用的 <strong>USB 调试</strong> 。禁用 ADB 将断开应用程序与 ADB 的连接。</p>
 </div>
 <div class="footnote">
 <hr />

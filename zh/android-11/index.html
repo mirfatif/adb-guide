@@ -958,12 +958,12 @@
 
 <div class="admonition note">
 <p class="admonition-title">说明</p>
-<p>使用 Android 10 或更早版本？ 关注<a href="../android-10/">Android 10</a> 指南。</p>
+<p>使用 Android 10 或更早版本？关注<a href="../android-10/">Android 10</a> 指南。</p>
 </div>
-<p>在 Android 11 及以上版本上，可以在无需连接到 PC 的情况下打开无线调试功能。 有一个内置选项打开<strong>无线调试</strong> (通过 Wi-Fi)。</p>
+<p>在 Android 11 及以上版本上，可以在无需连接到 PC 的情况下打开无线调试功能。有一个内置选项打开<strong>无线调试</strong> (通过 Wi-Fi)。</p>
 <h2 id="mdns-svc">mDNS 服务<a class="headerlink" href="#mdns-svc" title="Permanent link">&para;</a></h2>
 <p>Android 提供名为 <code>mDNS</code> （多播域名系统）的服务，用于在本地网络中发现服务。 <code>adb</code> 依赖此服务来发现设备，并在设备配对后自动连接。</p>
-<p>如果 <code>mDNS</code> 服务运行正常，您无需手动输入配对和连接端口，只需输入 <strong>配对码</strong> 即可。 该应用程序通过 <code>mDNS</code> 服务自动发现端口。</p>
+<p>如果 <code>mDNS</code> 服务运行正常，您无需手动输入配对和连接端口，只需输入 <strong>配对码</strong> 即可。该应用程序通过 <code>mDNS</code> 服务自动发现端口。</p>
 <p>如果您的设备上 <code>mDNS</code> 服务无法正常运行，可以尝试以下方法：</p>
 <ul>
 <li>禁用<strong>无线调试</strong>（及<strong>USB调试</strong>）将强制启动 <code>mdnsd</code> 服务（此操作在未获取root权限的情况下无法手动执行）。</li>
@@ -981,19 +981,19 @@
 <li>配对(需要配对端口和代码)</li>
 <li>正在连接 (需要连接端口)</li>
 </ul>
-<p>配对是一种认证机制，有点像蓝牙配对。 连接与 <a href="../android-10/#connect">TCP/IP 连接</a>。</p>
+<p>配对是一种认证机制，有点像蓝牙配对。连接与 <a href="../android-10/#connect">TCP/IP 连接</a>。</p>
 <p><img alt="无线ADB连接端口" class="media" src="../../img/android-11-conn-port.webp" /> <img alt="无线ADB配对端口" class="media" src="../../img/android-11-pair-port.webp" /></p>
-<p>有两个选项来执行配对和连接。 使用您发现更方便的地方。</p>
+<p>有两个选项来执行配对和连接。使用您发现更方便的地方。</p>
 <h3 id="pair-svc">配对方法1：通知<a class="headerlink" href="#pair-svc" title="Permanent link">&para;</a></h3>
 <ul>
 <li>将您的设备连接到 Wi-Fi</li>
-<li>打开应用并点击<strong>ADB访问</strong><sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup>。 在配对选项1下，点击 <em>“显示通知”</em> 开始配对服务。 出现了通知。</li>
+<li>打开应用并点击<strong>ADB访问</strong><sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup>。在配对选项1下，点击 <em>“显示通知”</em> 开始配对服务。出现了通知。</li>
 <li>在开发者选项中启用 <strong>无线调试</strong> 。</li>
 <li>打开 <strong>无线调试</strong> 屏幕并点击 <em>配对代码的配对设备</em>。</li>
 <li>注意(1)<strong>配对端口号</strong>，(2)<strong>配对代码</strong>，(3)<strong>连接端口号</strong>。</li>
-<li>按要求输入通知中的三个参数。 输入每个值后按回车键/发送按钮。</li>
+<li>按要求输入通知中的三个参数。输入每个值后按回车键/发送按钮。</li>
 </ul>
-<p>配对是在您输入两个配对参数后进行的。 连接端口输入后立即执行。</p>
+<p>配对是在您输入两个配对参数后进行的。连接端口输入后立即执行。</p>
 <div class="admonition info">
 <p class="admonition-title">信息</p>
 <p>如果<a href="#mdns-svc">mDNS服务</a>运行正常，您将无需手动输入配对和连接端口。</p>
@@ -1003,21 +1003,27 @@
     Android 11 ADB Pairing Guide
 </video>
 
+<p>如果安装 <a href="https://github.com/mirfatif/AdbPairingHelper">ADB 配对帮助</a> 应用程序并授予访问权限，您不需要手动输入配对代码：</p>
+<video class="media" controls muted>
+    <source src="../../img/android-11-pair-svc-helper.mp4" type="video/webm">
+    Android 11 ADB Pairing Guide with Pairing Helper app
+</video>
+
 <h3 id="pair-screen">配对方法 2：分屏<a class="headerlink" href="#pair-screen" title="Permanent link">&para;</a></h3>
 <ul>
 <li>将您的设备连接到 Wi-Fi</li>
-<li>打开应用并点击<strong>ADB访问</strong><sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>。 点击 <em>"打开开发者选项"</em> 按钮打开同样的选项。</li>
+<li>打开应用并点击<strong>ADB访问</strong><sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>。点击 <em>"打开开发者选项"</em> 按钮打开同样的选项。</li>
 <li>在开发者选项中启用 <strong>无线调试</strong> 。</li>
 <li>打开 <strong>无线调试</strong> 屏幕并点击 <em>配对代码的配对设备</em>。</li>
 <li>注意(1)<strong>配对端口号</strong>，(2)<strong>配对代码</strong>，(3)<strong>连接端口号</strong>。</li>
 <li>切换到 <a href="https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode#split-screen_mode">Split-Screen</a> 来同时打开应用程序和开发者选项。</li>
 <li>在应用中，滚动到配对选项 2。</li>
-<li>输入配对代码和端口，然后点击 <em>"配对"</em> "按钮。 配对已完成。</li>
-<li>成功配对后，连接部分将被打开. 输入连接端口，然后点击 <em>"连接"</em> 按钮。 连接已完成。</li>
+<li>输入配对代码和端口，然后点击 <em>"配对"</em> "按钮。配对已完成。</li>
+<li>成功配对后，连接部分将被打开. 输入连接端口，然后点击 <em>"连接"</em> 按钮。连接已完成。</li>
 </ul>
 <div class="admonition info">
 <p class="admonition-title">信息</p>
-<p>如果<a href="#mdns-svc">mDNS 服务</a> 工作正确，您不需要手动输入配对和连接端口。 这些字段是自动填充的。</p>
+<p>如果<a href="#mdns-svc">mDNS 服务</a> 工作正确，您不需要手动输入配对和连接端口。这些字段是自动填充的。</p>
 </div>
 <video class="media" controls muted>
     <source src="../../img/android-11-pair-screen.mp4" type="video/webm">
@@ -1026,22 +1032,22 @@
 
 <div class="admonition note">
 <p class="admonition-title">说明</p>
-<p>您应该在开发者选项中启用 <strong>无线调试</strong> 或 <strong>USB 调试</strong> 。 禁用 ADB 将断开应用程序与 ADB 的连接。</p>
+<p>您应该在开发者选项中启用 <strong>无线调试</strong> 或 <strong>USB 调试</strong> 。禁用 ADB 将断开应用程序与 ADB 的连接。</p>
 </div>
 <h2 id="adb-wifi-dependency">ADB 依赖于Wi-Fi<a class="headerlink" href="#adb-wifi-dependency" title="Permanent link">&para;</a></h2>
-<p>配对时出现的一个问题是，您需要保持设备连接到 Wi-Fi 网络，以便保持<strong>无线调试</strong> 启用。 但设备可以断断开与 Wi-Fi 网络的连接，尤其是当屏幕关闭时。 在这种情况下，应用会失去ADB连接。 它可能令人沮丧。</p>
+<p>配对时出现的一个问题是，您需要保持设备连接到 Wi-Fi 网络，以便保持<strong>无线调试</strong> 启用。但设备可以断断开与 Wi-Fi 网络的连接，尤其是当屏幕关闭时。在这种情况下，应用会失去ADB连接。它可能令人沮丧。</p>
 <p>这个问题有两个可能的解决办法：</p>
 <ol>
 <li>
 <p>同时启用<strong>USB调试</strong>以及<strong>无线调试</strong>，然后再进行配对。</p>
 </li>
 <li>
-<p>或者在应用程序设置中勾选选项 <strong>自动切换到 TCP/IP</strong> 。 每次成功配对后，它都会在传统<a href="../android-10/">TCP/IP模式</a>下重启ADB守护进程(<code>adbd</code>)。</p>
+<p>或者在应用程序设置中勾选选项 <strong>自动切换到 TCP/IP</strong> 。每次成功配对后，它都会在传统<a href="../android-10/">TCP/IP模式</a>下重启ADB守护进程(<code>adbd</code>)。</p>
 <p><img alt="自动切换到 TCP/IP" class="media" src="../../img/auto-switch-to-tcp-ip.webp" /></p>
 </li>
 </ol>
 <p>现在，每次配对后，您都可以关闭<strong>无线调试</strong>并启用<strong>USB调试</strong>。</p>
-<p>第二种方法的另一个好处是，即使您关闭了 <strong>USB 调试</strong>， 只是打开它，应用程序应该连接到 ADB。 除非您重新启动设备，否则不需要重新配对。 这是因为当<strong>USB调试</strong>功能被禁用时，TCP/IP设置（系统属性： <code>service.adb.tcp.port</code>）不会被重置。 查看更多详情 <a href="https://android.stackexchange.com/a/232083/218526">here</a>。</p>
+<p>第二种方法的另一个好处是，即使您关闭了 <strong>USB 调试</strong>， 只是打开它，应用程序应该连接到 ADB。除非您重新启动设备，否则不需要重新配对。这是因为当<strong>USB调试</strong>功能被禁用时，TCP/IP设置（系统属性： <code>service.adb.tcp.port</code>）不会被重置。查看更多详情 <a href="https://android.stackexchange.com/a/232083/218526">here</a>。</p>
 <div class="footnote">
 <hr />
 <ol>

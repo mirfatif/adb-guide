@@ -893,11 +893,11 @@
 
   <h1>ADB 连接服务</h1>
 
-<p>应用程序的某些功能要求设备重启后立即使用 root 权限或 ADB 权限。 例如，<a href="https://mirfatif.github.io/PermissionManagerX/help/en/#perm_watcher">权限Watcher</a>, <a href="https://mirfatif.github.io/PermissionManagerX/help/en/#scheduled_checker">Scheduled Checks</a>, <a href="https://mirfatif.github.io/WhatsRunning/help/en/#watcher">Process Watcher</a> 和 <a href="https://github.com/mirfatif/Fyrypt?tab=readme-ov-file#uid-firewall">Firewall</a>. 但如果在 App 启动后尚未启用 ADB ， 除非以打开应用程序的方式明确完成，否则应用将不会再尝试连接到 ADB。</p>
-<p>有一个解决办法。 若以自动化方式在启动时启用ADB，可通过发送以下 <code>Intent</code> 通知应用ADB已启用：</p>
+<p>应用程序的某些功能要求设备重启后立即使用 root 权限或 ADB 权限。例如，<a href="https://mirfatif.github.io/PermissionManagerX/help/en/#perm_watcher">权限Watcher</a>, <a href="https://mirfatif.github.io/PermissionManagerX/help/en/#scheduled_checker">Scheduled Checks</a>, <a href="https://mirfatif.github.io/WhatsRunning/help/en/#watcher">Process Watcher</a> 和 <a href="https://github.com/mirfatif/Fyrypt?tab=readme-ov-file#uid-firewall">Firewall</a>. 但如果在 App 启动后尚未启用 ADB ， 除非以打开应用程序的方式明确完成，否则应用将不会再尝试连接到 ADB。</p>
+<p>有一个解决办法。若以自动化方式在启动时启用ADB，可通过发送以下 <code>Intent</code> 通知应用ADB已启用：</p>
 <pre><code>am startservice -a PKG_NAME.action.ADB_CONNECT -d adb://:5555
 </code></pre>
-<p>其中 <code>PKG_NAME</code> 是应用程序的包名， <code>5555</code> 是 ADB 端口。 您也可以像这样同时传递主机名和端口： <code>adb://127.0.0.1:5555</code>。</p>
+<p>其中 <code>PKG_NAME</code> 是应用程序的包名， <code>5555</code> 是 ADB 端口。您也可以像这样同时传递主机名和端口： <code>adb://127.0.0.1:5555</code>。</p>
 <p>对于后台器，命令应该是：</p>
 <pre><code>am startservice -a com.mirfatif.backopier.action.ADB_CONNECT -d adb://:5555
 </code></pre>
@@ -928,7 +928,7 @@
 </details>
 <div class="admonition note">
 <p class="admonition-title">说明</p>
-<p>无人值守的ADB连接仅在您已勾选 <em>"始终允许来自此计算机"</em> 选项时生效，该选项需在为应用启用USB调试时进行设置。 请参阅<a href="../android-10/#connect">将应用连接到 ADB</a>。</p>
+<p>无人值守的ADB连接仅在您已勾选 <em>"始终允许来自此计算机"</em> 选项时生效，该选项需在为应用启用USB调试时进行设置。请参阅<a href="../android-10/#connect">将应用连接到 ADB</a>。</p>
 </div>
 
 
