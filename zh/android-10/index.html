@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://mirfatif.github.io/adb-guide/zh/android-10/">
       
       
-        <link rel="prev" href="../dev-opts/">
+        <link rel="prev" href="../mdns/">
       
       
         <link rel="next" href="../android-11/">
@@ -406,6 +406,33 @@
       
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../mdns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    端口发现
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -564,10 +591,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -585,8 +612,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -648,6 +675,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -663,10 +694,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
             
   
   
@@ -684,8 +715,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -786,6 +817,34 @@
   
   
     <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/PrivacyX" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    隐私X
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="https://github.com/mirfatif/Backopier" class="md-nav__link">
         
   
@@ -794,6 +853,34 @@
     
   
     Backopier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/AdbPairingHelper" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADB 配对帮助
   
 
     
@@ -840,10 +927,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
             
   
   
@@ -861,8 +948,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -995,26 +1082,25 @@
 
 <h2 id="connect">将应用程序连接到ADB<a class="headerlink" href="#connect" title="Permanent link">&para;</a></h2>
 <ul>
-<li>打开应用并点击<strong>ADB访问</strong><sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>。</li>
-<li>输入端口 <code>5555</code> （来自上一节），然后点击连接。</li>
+<li>打开应用程序并点击 <strong>ADB 访问</strong> 。</li>
+<li>如果您的设备运行的是 Android 11 或更高版本，请选择顶部的 <em>“通过电脑连接”</em> 选项。</li>
+<li>在应用中输入端口号 <code>5555</code> （来自上一节），然后按回车键。</li>
 <li>如需询问则允许 USB 调试 。</li>
 </ul>
 <video class="media" controls muted>
-    <source src="../../img/android-10-connect.mp4" type="video/webm">
+    <source src="../../img/android-10-connect-manual.mp4" type="video/webm">
+    Android 10 ADB Guide
+</video>
+
+<p>如果 <a href="../mdns/">端口发现</a> 功能正常，则无需手动输入端口：</p>
+<video class="media" controls muted>
+    <source src="../../img/android-10-connect-auto.mp4" type="video/webm">
     Android 10 ADB Guide
 </video>
 
 <div class="admonition note">
 <p class="admonition-title">说明</p>
 <p>您应该在开发者选项中保留启用的 <strong>USB 调试</strong> 。禁用 ADB 将断开应用程序与 ADB 的连接。</p>
-</div>
-<div class="footnote">
-<hr />
-<ol>
-<li id="fn:1">
-<p>如果<strong>ADB 访问</strong> 在抽屉里不可见， 按住应用程序图标/元件(在抽屉中)，除非显示ADB 访问复选框。&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
-</li>
-</ol>
 </div>
 
 

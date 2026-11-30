@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Android 11+ руководство по беспроводной отладке — встроенный режим беспроводной отладки, обнаружение mDNS, методы сопряжения (уведомления/сплит-экрана) и заметки Wi-Fi.">
+        <meta name="description" content="Android 11+ руководство по беспроводной отладке — встроенный режим беспроводной отладки (уведомления/сплит-экрана), код и порты автозаполнения и заметки Wi-Fi.">
       
       
         <meta name="author" content="Irfan Latif">
@@ -98,7 +98,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mdns-svc" class="md-skip">
+        <a href="#auto-fill" class="md-skip">
           Перейти к содержанию
         </a>
       
@@ -409,6 +409,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../mdns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Обнаружение портов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../android-10/" class="md-nav__link">
         
   
@@ -492,10 +519,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#mdns-svc" class="md-nav__link">
+  <a href="#auto-fill" class="md-nav__link">
     <span class="md-ellipsis">
       
-        mDNS сервис
+        Автозаполнение кода и портов
       
     </span>
   </a>
@@ -506,12 +533,12 @@
   <a href="#pair" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ADB пары / Подключение
+        ADB Сопряжение / Соединение
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="ADB пары / Подключение">
+    <nav class="md-nav" aria-label="ADB Сопряжение / Соединение">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -586,10 +613,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -607,8 +634,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -670,6 +697,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -685,10 +716,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
             
   
   
@@ -706,8 +737,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -808,6 +839,34 @@
   
   
     <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/PrivacyX" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Приватность X
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="https://github.com/mirfatif/Backopier" class="md-nav__link">
         
   
@@ -816,6 +875,34 @@
     
   
     Backopier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/AdbPairingHelper" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADB помощник по парингу
   
 
     
@@ -862,10 +949,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
             
   
   
@@ -883,8 +970,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -961,19 +1048,19 @@
 <p>Использование Android 10 или более ранней версии? Следуйте инструкции <a href="../android-10/">Android 10</a>.</p>
 </div>
 <p>На Android 11 и выше можно включить беспроводную отладку без подключения к компьютеру. Есть встроенная опция включения <strong>Беспроводной отладки</strong> (через Wi-Fi).</p>
-<h2 id="mdns-svc">mDNS сервис<a class="headerlink" href="#mdns-svc" title="Permanent link">&para;</a></h2>
-<p>Android имеет службу под названием <code>mDNS</code> (многоликовая система доменного имени), которая облегчает обнаружение служб локальной сети. <code>adb</code> опирается на эту службу, чтобы обнаружить и автоматически подключаться к устройствам после того, как они будут в паре.</p>
-<p>Если <code>mDNS</code> работает корректно, вам не нужно вводить порты подключения вручную, но <strong>только код подключения</strong>. Приложение автоматически обнаруживает порты с помощью сервиса <code>mDNS</code>.</p>
-<p>Если <code>mDNS</code> служба не работает на вашем устройстве, вы можете попробовать несколько вещей:</p>
-<ul>
-<li>Отключение <strong>Беспроводной отладки</strong> (и <strong>Отладка по USB</strong>) запускает службу <code>mdnsd</code> (которую невозможно сделать вручную без root).</li>
-<li>Принудительное прекращение приложения создает воссоздание слушателей трансляции <code>mDNS</code>.</li>
-</ul>
 <div class="admonition note">
 <p class="admonition-title">Примечание</p>
 <p>Прежде чем продолжить, пожалуйста, убедитесь, что вы включили <a href="../dev-opts/">Параметры разработчика</a>.</p>
 </div>
-<h2 id="pair">ADB пары / Подключение<a class="headerlink" href="#pair" title="Permanent link">&para;</a></h2>
+<h2 id="auto-fill">Автозаполнение кода и портов<a class="headerlink" href="#auto-fill" title="Permanent link">&para;</a></h2>
+<p>Ввод кода сопряжения, порта сопряжения, а затем порта подключения - это боль. Если <a href="../mdns/">Port Discovery</a> работает, вам не нужно вводить порты вручную. Но код сопряжения все еще остался. Используя функцию специальных возможностей Android, мы стараемся автоматизировать этот шаг за вами. Вы можете включить доступность перед выполнением следующих шагов:</p>
+<video class="media" controls muted>
+    <source src="../../img/enable-accessibility.mp4" type="video/webm">
+    Enable accessibility for pairing code auto-fill
+</video>
+
+<p>Если приложение не использует функцию специальных возможностей (возможно, потому что это может нарушить <a href="https://support.google.com/googleplay/android-developer/answer/16909972#accessibility">политику Play Store</a>), вы можете обратиться за помощью в <a href="https://github.com/mirfatif/AdbPairingHelper">ADB Pairing Helper</a>.</p>
+<h2 id="pair">ADB Сопряжение / Соединение<a class="headerlink" href="#pair" title="Permanent link">&para;</a></h2>
 <p>Включите <strong>Беспроводная отладка</strong> в Опциях разработчика, а также проверьте <strong>Отключение таймаута авторизации ADB</strong> во избежание повторения шагов сопряжения снова и снова.</p>
 <p><img alt="Порт беспроводного подключения ADB" class="media" src="../../img/adb-in-dev-opts-11.webp" /></p>
 <p>Это двухэтапный процесс:</p>
@@ -987,46 +1074,44 @@
 <h3 id="pair-svc">Метод пары 1: уведомление<a class="headerlink" href="#pair-svc" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Подключите ваше устройство к сети Wi-Fi.</li>
-<li>Откройте приложение и нажмите на <strong>ADB Access</strong><sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. Под опцией Pairing 1 нажмите <em>"Показать уведомления"</em>, чтобы начать службу сопряжения. Появляется уведомление.</li>
+<li>Откройте приложение и нажмите кнопку <strong>ADB Access</strong>. Выбери вверху пункт <em>«Сопряжение и подключение с уведомлением»</em>. Появляется уведомление.</li>
+<li>Откройте <em>"Параметры разработчика"</em>.</li>
 <li>Включите <strong>Беспроводную отладку</strong> в настройках разработчика.</li>
 <li>Откройте экран <strong>Беспроводная отладка</strong> и нажмите <em>"Соединить устройство с кодом соединения"</em>.</li>
 <li>Обратите внимание на (1) <strong>парный номер порта</strong>, (2) <strong>код сопряжения</strong> и (3) <strong>номер порта соединения</strong>.</li>
 <li>Введите 3 параметра в уведомлении один на один в соответствии с просьбой. Нажмите клавишу Enter / Send в уведомлении после ввода каждого значения.</li>
 </ul>
 <p>Сопряжение выполняется после ввода обоих параметров сопряжения. При этом соединение выполняется сразу же после ввода порта подключения.</p>
-<div class="admonition info">
-<p class="admonition-title">Инфо</p>
-<p>Если <a href="#mdns-svc">mDNS сервис</a> работает корректно, вам не будет предложено войти в порты подключения и подключения.</p>
-</div>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-svc.mp4" type="video/webm">
+    <source src="../../img/android-11-pair-connect-notif-manual.mp4" type="video/webm">
     Android 11 ADB Pairing Guide
 </video>
 
-<p>Если <a href="https://github.com/mirfatif/AdbPairingHelper">Помощник ADB Pairing Helper</a> установлено и предоставлено разрешение на доступность, вам не нужно вручную вводить код сопряжения:</p>
+<p>Если <a href="#auto-fill">Auto-Fill</a> работает, вам не нужно вводить код и порты вручную:</p>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-svc-helper.mp4" type="video/webm">
-    Android 11 ADB Pairing Guide with Pairing Helper app
+    <source src="../../img/android-11-pair-connect-notif-auto.mp4" type="video/webm">
+    Android 11 ADB Pairing Guide
 </video>
 
 <h3 id="pair-screen">Метод сочетания 2: Разделение экрана<a class="headerlink" href="#pair-screen" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Подключите ваше устройство к сети Wi-Fi.</li>
-<li>Откройте приложение и нажмите на <strong>ADB Access</strong><sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. Нажмите <em>"Open Developer Options"</em>, чтобы открыть то же самое.</li>
+<li>Откройте приложение и нажмите кнопку <strong>ADB Access</strong>. Выбери вверху пункт <em>«Соединить и подключить с разделением экрана»</em>.</li>
+<li>Откройте <em>"Опции разработчика"</em> в режиме <a href="https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode#split-screen_mode">Split-Screen</a>, чтобы настройки приложения и разработчика открывались параллельно друг с другом.</li>
 <li>Включите <strong>Беспроводную отладку</strong> в настройках разработчика.</li>
 <li>Откройте экран <strong>Беспроводная отладка</strong> и нажмите <em>"Соединить устройство с кодом соединения"</em>.</li>
 <li>Обратите внимание на (1) <strong>парный номер порта</strong>, (2) <strong>код сопряжения</strong> и (3) <strong>номер порта соединения</strong>.</li>
-<li>Переключитесь на <a href="https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode#split-screen_mode">Split-Screen</a>, чтобы открыть приложение и параметры разработчика одновременно.</li>
-<li>В приложении прокрутите в сторону Пара вариант 2.</li>
-<li>Введите код подключения и порт и нажмите кнопку <em>"Пароть"</em>. Сопряжение выполняется.</li>
-<li>После успешной подключения открывается раздел подключения. Введите порт подключения и нажмите кнопку <em>"Подключить"</em>. Соединение выполнено.</li>
+<li>Введи код сопряжения и номер порта в приложении. Нажмите Enter после ввода каждого значения. Сопряжение выполняется.</li>
+<li>После успешной пары введите порт подключения и нажмите Enter. Соединение выполнено.</li>
 </ul>
-<div class="admonition info">
-<p class="admonition-title">Инфо</p>
-<p>Вам не нужно вручную вводить порты подключения и подключения, если <a href="#mdns-svc">mDNS сервис</a> работает корректно. Эти поля автоматически заполнены.</p>
-</div>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-screen.mp4" type="video/webm">
+    <source src="../../img/android-11-pair-connect-split-manual.mp4" type="video/webm">
+    Android 11 ADB Pairing Guide
+</video>
+
+<p>Если <a href="#auto-fill">Auto-Fill</a> работает, вам не нужно вводить код и порты вручную:</p>
+<video class="media" controls muted>
+    <source src="../../img/android-11-pair-connect-split-auto.mp4" type="video/webm">
     Android 11 ADB Pairing Guide
 </video>
 
@@ -1048,14 +1133,6 @@
 </ol>
 <p>Теперь, после каждой пары вы можете отключить <strong>Беспроводную отладку</strong> и оставить <strong>включенной отладку по USB</strong>.</p>
 <p>Дополнительным преимуществом второго подхода является то, что даже если вы отключите <strong>отладку по USB</strong>, просто включите его, и приложение должно подключаться к ADB. Не требуется повторное подключение, если не перезапустите устройство. Это потому, что настройки TCP/IP (системное свойство: <code>service.adb.tcp.port</code>) не сбрасываются, когда <strong>отладка по USB</strong> отключена. Подробнее об <a href="https://android.stackexchange.com/a/232083/218526">here</a>.</p>
-<div class="footnote">
-<hr />
-<ol>
-<li id="fn:1">
-<p>Если <strong>Доступ к ADB</strong> не виден в меню ящика, нажать и удерживать иконку/метку приложения (в ящике), если не появится флажок доступа ADB.&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
-</li>
-</ol>
-</div>
 
 
 

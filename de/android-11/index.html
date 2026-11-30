@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Android 11+ Leitfaden für drahtlose Debugging — verwenden Sie eingebautes Wireless Debugging, mDNS Entdeckung, Paarungsmethoden (Benachrichtigung/Split-Screen) und Wi-Fi-Notizen.">
+        <meta name="description" content="Android 11+ Anleitung für drahtlose Debugging — verwenden Sie eingebaute Wireless Debugging, Paarungsmethoden (Benachrichtigung/Split-Screen), Auto-Ausfüllen von Code und Ports und Wi-Fi-Notizen.">
       
       
         <meta name="author" content="Irfan Latif">
@@ -98,7 +98,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mdns-svc" class="md-skip">
+        <a href="#auto-fill" class="md-skip">
           Zum Inhalt
         </a>
       
@@ -409,6 +409,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../mdns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Port-Entdeckung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../android-10/" class="md-nav__link">
         
   
@@ -492,10 +519,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#mdns-svc" class="md-nav__link">
+  <a href="#auto-fill" class="md-nav__link">
     <span class="md-ellipsis">
       
-        mDNS-Service
+        Code und Ports automatisch ausfüllen
       
     </span>
   </a>
@@ -506,12 +533,12 @@
   <a href="#pair" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ADB Paarung / Verbinden
+        ADB Paarung / Verbindung
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="ADB Paarung / Verbinden">
+    <nav class="md-nav" aria-label="ADB Paarung / Verbindung">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -586,10 +613,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -607,8 +634,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -670,6 +697,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -685,10 +716,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
             
   
   
@@ -706,8 +737,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -808,6 +839,34 @@
   
   
     <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/PrivacyX" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PrivacyX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="https://github.com/mirfatif/Backopier" class="md-nav__link">
         
   
@@ -816,6 +875,34 @@
     
   
     Backopier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/AdbPairingHelper" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADB Pairing Helfer
   
 
     
@@ -862,10 +949,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
             
   
   
@@ -883,8 +970,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -961,19 +1048,19 @@
 <p>Verwenden von Android 10 oder einer früheren Version? Folge der <a href="../android-10/">Android 10</a> Anleitung.</p>
 </div>
 <p>Auf Android 11 und höher ist es möglich, Wireless Debugging zu aktivieren, ohne sich mit einem PC zu verbinden. Es gibt eine integrierte Option, um <strong>Wireless Debugging</strong> (über Wi-Fi) zu aktivieren.</p>
-<h2 id="mdns-svc">mDNS-Service<a class="headerlink" href="#mdns-svc" title="Permanent link">&para;</a></h2>
-<p>Android hat einen Dienst namens <code>mDNS</code> (Multi-cast Domain Name System), der die Entdeckung von Diensten im lokalen Netzwerk erleichtert. <code>adb</code> verlässt sich auf diesen Service, um Geräte zu entdecken und automatisch zu verbinden, sobald sie gepaart sind.</p>
-<p>Wenn der <code>mDNS</code> Dienst korrekt funktioniert, müssen Sie nicht manuell die Paarungs- und Verbindungs-Ports eingeben, sondern <strong>nur den Paarungscode</strong>. Die App entdeckt automatisch die Ports, die den <code>mDNS</code> Dienst nutzen.</p>
-<p>Wenn der <code>mDNS</code> Dienst auf Ihrem Gerät nicht funktioniert, können Sie ein paar Dinge versuchen:</p>
-<ul>
-<li>Das Deaktivieren der <strong>Wireless Debugging</strong> (und <strong>USB Debugging</strong>) Force startet den <code>mdnsd</code> Dienst (kann nicht manuell ohne Root durchgeführt werden).</li>
-<li>Erzwinge das Stoppen der App erzwingt die <code>mDNS</code> Broadcast-Zuhörer.</li>
-</ul>
 <div class="admonition note">
 <p class="admonition-title">Notiz</p>
 <p>Bevor du fortfährst, stelle bitte sicher, dass du die aktiviert hast <a href="../dev-opts/">Entwickleroptionen</a>.</p>
 </div>
-<h2 id="pair">ADB Paarung / Verbinden<a class="headerlink" href="#pair" title="Permanent link">&para;</a></h2>
+<h2 id="auto-fill">Code und Ports automatisch ausfüllen<a class="headerlink" href="#auto-fill" title="Permanent link">&para;</a></h2>
+<p>Manuelle Eingabe des Paarungscodes, Paarungsport und dann Verbindungsport ist ein Schmerz. Wenn <a href="../mdns/">Port Discovery</a> funktioniert, müssen Sie die Ports nicht manuell eingeben. Aber es bleibt noch Code zum Pairing übrig. Indem wir die Android-Zugänglichkeitsfunktion nutzen, versuchen wir, diesen Schritt für Sie zu automatisieren. Sie können die Bedienungshilfen aktivieren bevor Sie die nächsten Schritte durchführen:</p>
+<video class="media" controls muted>
+    <source src="../../img/enable-accessibility.mp4" type="video/webm">
+    Enable accessibility for pairing code auto-fill
+</video>
+
+<p>Wenn die App die Barrierefreiheits-Funktion nicht verwendet (möglicherweise weil sie die <a href="https://support.google.com/googleplay/android-developer/answer/16909972#accessibility">Play Store-Richtlinie</a>), du kannst Hilfe von der <a href="https://github.com/mirfatif/AdbPairingHelper">ADB Pairing Helper</a> App nehmen.</p>
+<h2 id="pair">ADB Paarung / Verbindung<a class="headerlink" href="#pair" title="Permanent link">&para;</a></h2>
 <p>Aktiviere <strong>Wireless Debugging</strong> in Entwickler-Optionen, und überprüfe auch <strong>Deaktiviere ADB-Autorisierungs-Timeout</strong> um zu vermeiden, dass die Paarungsschritte immer wieder wiederholt werden.</p>
 <p><img alt="Anschluss für kabellose ADB-Verbindung" class="media" src="../../img/adb-in-dev-opts-11.webp" /></p>
 <p>Es ist ein 2-Schritt-Prozess:</p>
@@ -987,46 +1074,44 @@
 <h3 id="pair-svc">Kopplungsmethode 1: Benachrichtigung<a class="headerlink" href="#pair-svc" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Verbinden Sie Ihr Gerät mit einem Wi-Fi-Netzwerk.</li>
-<li>Öffne die App und tippe auf <strong>ADB Access</strong><sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. Unter Kopplungsoption 1 tippen Sie auf <em>"Benachrichtigung anzeigen</em>, um den Paarungsdienst zu starten. Es erscheint eine Benachrichtigung.</li>
+<li>Öffne die App und tippe auf <strong>ADB Access</strong>. Wähle das <em>"Paar und verbinde dich mit Benachrichtigung"</em> oben aus. Es erscheint eine Benachrichtigung.</li>
+<li>Öffne <em>"Entwickleroptionen"</em>.</li>
 <li>Aktiviere <strong>Wireless Debugging</strong> in Entwickler-Optionen.</li>
 <li>Öffne <strong>Wireless Debugging</strong> Bildschirm und tippe auf <em>"Gerät mit Paarcode"</em>.</li>
 <li>Beachte die (1) <strong>Paarungsport Nummer</strong>, (2) <strong>Paarungscode</strong>, und (3) <strong>Verbindungsport Nummer</strong>.</li>
 <li>Geben Sie die 3 Parameter in der Benachrichtigung einzeln wie gewünscht ein. Drücken Sie die Taste Enter / Senden in der Benachrichtigung nach Eingabe der Werte.</li>
 </ul>
 <p>Die Paarung erfolgt nach Eingabe beider Paarungsparameter. Während der Verbindung wird sobald der Verbindungs-Port eingegeben wird.</p>
-<div class="admonition info">
-<p class="admonition-title">Info</p>
-<p>Sie werden nicht aufgefordert, die Paarungs- und Verbindungsporte einzugeben, wenn <a href="#mdns-svc">mDNS service</a> korrekt funktioniert.</p>
-</div>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-svc.mp4" type="video/webm">
+    <source src="../../img/android-11-pair-connect-notif-manual.mp4" type="video/webm">
     Android 11 ADB Pairing Guide
 </video>
 
-<p>Wenn die App <a href="https://github.com/mirfatif/AdbPairingHelper">ADB Pairing Helper</a> installiert ist und die Berechtigung für die Barrierefreiheit erteilt wurde, musst du den Kopplungscode nicht manuell eingeben:</p>
+<p>Wenn <a href="#auto-fill">Auto-Fill</a> funktioniert, müssen Sie den Code und die Ports nicht manuell eingeben:</p>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-svc-helper.mp4" type="video/webm">
-    Android 11 ADB Pairing Guide with Pairing Helper app
+    <source src="../../img/android-11-pair-connect-notif-auto.mp4" type="video/webm">
+    Android 11 ADB Pairing Guide
 </video>
 
 <h3 id="pair-screen">Paarmethode 2: Split-Screen<a class="headerlink" href="#pair-screen" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Verbinden Sie Ihr Gerät mit einem Wi-Fi-Netzwerk.</li>
-<li>Öffne die App und tippe auf <strong>ADB Access</strong><sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. Tippe auf <em>"Entwickleroptionen öffnen"</em>, um dasselbe zu öffnen.</li>
+<li>Öffne die App und tippe auf <strong>ADB Access</strong>. Wählen Sie das <em>"Paar und verbinden Sie sich mit Splitscreen-"</em> Option oben.</li>
+<li>Öffne <em>„Entwickleroptionen“</em> im <a href="https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode#split-screen_mode">Split-Screen</a>-Modus, sodass die App und die Entwickleroptionen nebeneinander angezeigt werden.</li>
 <li>Aktiviere <strong>Wireless Debugging</strong> in Entwickler-Optionen.</li>
 <li>Öffne <strong>Wireless Debugging</strong> Bildschirm und tippe auf <em>"Gerät mit Paarcode"</em>.</li>
 <li>Beachte die (1) <strong>Paarungsport Nummer</strong>, (2) <strong>Paarungscode</strong>, und (3) <strong>Verbindungsport Nummer</strong>.</li>
-<li>Wechseln Sie zu <a href="https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode#split-screen_mode">Split-Screen</a>, um die App und Entwickleroptionen gleichzeitig zu öffnen.</li>
-<li>In der App scrollen Sie zur Pairing Option 2.</li>
-<li>Geben Sie den Paarcode und den Port ein und tippen Sie auf die Schaltfläche <em>"Paaren"</em>. Paarung wird durchgeführt.</li>
-<li>Nach erfolgreicher Paarung wird der Verbindungsbereich geöffnet. Geben Sie den Verbindungsanschluss ein und tippen Sie auf <em>"Verbinden"</em>. Verbindung ausgeführt.</li>
+<li>Geben Sie den Paarcode und den Port in der App ein. Drücken Sie die Eingabetaste, nachdem Sie jeden Wert eingegeben haben. Paarung wird durchgeführt.</li>
+<li>Nach erfolgreicher Paarung geben Sie den Verbindungsport ein und drücken die Eingabetaste. Verbindung ausgeführt.</li>
 </ul>
-<div class="admonition info">
-<p class="admonition-title">Info</p>
-<p>Sie müssen die Paarungs- und Verbindungsporte nicht manuell eingeben, wenn <a href="#mdns-svc">mDNS service</a> korrekt funktioniert. Diese Felder sind automatisch ausgefüllt.</p>
-</div>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-screen.mp4" type="video/webm">
+    <source src="../../img/android-11-pair-connect-split-manual.mp4" type="video/webm">
+    Android 11 ADB Pairing Guide
+</video>
+
+<p>Wenn <a href="#auto-fill">Auto-Fill</a> funktioniert, müssen Sie den Code und die Ports nicht manuell eingeben:</p>
+<video class="media" controls muted>
+    <source src="../../img/android-11-pair-connect-split-auto.mp4" type="video/webm">
     Android 11 ADB Pairing Guide
 </video>
 
@@ -1048,14 +1133,6 @@
 </ol>
 <p>Nach jedem Paar kannst du nun das <strong>Wireless Debugging</strong> ausschalten und das <strong>USB Debugging</strong> aktivieren.</p>
 <p>Ein weiterer Vorteil des zweiten Ansatzes ist, dass selbst wenn du das <strong>USB-Debugging</strong> deaktivierst, aktivieren Sie es einfach und die App sollte sich mit ADB verbinden. Es ist keine erneute Paarung erforderlich, es sei denn, Sie starten das Gerät neu. Es liegt daran, dass die TCP/IP-Einstellungen (System-Eigenschaft: <code>service.adb.tcp.port</code>) nicht zurückgesetzt werden, wenn <strong>USB-Debugging</strong> deaktiviert ist. Weitere Details <a href="https://android.stackexchange.com/a/232083/218526">here</a>.</p>
-<div class="footnote">
-<hr />
-<ol>
-<li id="fn:1">
-<p>Wenn <strong>ADB Access</strong> im Drawer-Menü nicht sichtbar ist, Drücken und halten Sie das Symbol der Anwendung (in der Schublade), es sei denn, das Kontrollkästchen für den ADB Access wird angezeigt.&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
-</li>
-</ol>
-</div>
 
 
 

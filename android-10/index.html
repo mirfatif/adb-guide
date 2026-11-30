@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://mirfatif.github.io/adb-guide/android-10/">
       
       
-        <link rel="prev" href="../dev-opts/">
+        <link rel="prev" href="../mdns/">
       
       
         <link rel="next" href="../android-11/">
@@ -406,6 +406,33 @@
       
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../mdns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Port Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -564,10 +591,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -585,8 +612,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -648,6 +675,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -663,10 +694,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
             
   
   
@@ -684,8 +715,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -786,6 +817,34 @@
   
   
     <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/PrivacyX" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PrivacyX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="https://github.com/mirfatif/Backopier" class="md-nav__link">
         
   
@@ -794,6 +853,34 @@
     
   
     Backopier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/AdbPairingHelper" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADB Pairing Helper
   
 
     
@@ -840,10 +927,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
             
   
   
@@ -861,8 +948,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -995,26 +1082,25 @@
 
 <h2 id="connect">Connect the app to ADB<a class="headerlink" href="#connect" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Open the app and tap <strong>ADB Access</strong><sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>.</li>
-<li>Enter the port <code>5555</code> (from the previous section) and tap connect.</li>
+<li>Open the app and tap <strong>ADB Access</strong>.</li>
+<li>If your device runs Android 11 or above, select the <em>"Connect using a computer"</em> option at the top.</li>
+<li>Enter the port <code>5555</code> (from the previous section) in the app and press Enter.</li>
 <li><em>Allow USB Debugging</em> if asked.</li>
 </ul>
 <video class="media" controls muted>
-    <source src="../img/android-10-connect.mp4" type="video/webm">
+    <source src="../img/android-10-connect-manual.mp4" type="video/webm">
+    Android 10 ADB Guide
+</video>
+
+<p>If <a href="../mdns/">Port Discovery</a> is working, you don't need to enter the port manually:</p>
+<video class="media" controls muted>
+    <source src="../img/android-10-connect-auto.mp4" type="video/webm">
     Android 10 ADB Guide
 </video>
 
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>You should leave the <strong>USB debugging</strong> enabled in Developer Options. Disabling the ADB will disconnect the app from ADB.</p>
-</div>
-<div class="footnote">
-<hr />
-<ol>
-<li id="fn:1">
-<p>If <strong>ADB Access</strong> is not visible in the drawer menu, press and hold the application icon/label (in the drawer) unless the ADB Access check box appears.&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
-</li>
-</ol>
 </div>
 
 

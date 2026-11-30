@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Guía de depuración inalámbrica para Android 11+: utiliza depuración inalámbrica integrada, descubrimiento de mDNS, métodos de emparejamiento (notificación/pantalla dividida) y notas Wi-Fi.">
+        <meta name="description" content="Guía de depuración inalámbrica para Android 11+: utiliza el código de depuración inalámbrica integrado, métodos de emparejamiento (pantalla de notificación/dividido), código de relleno automático y puertos, y notas Wi-Fi.">
       
       
         <meta name="author" content="Irfan Latif">
@@ -98,7 +98,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mdns-svc" class="md-skip">
+        <a href="#auto-fill" class="md-skip">
           Saltar a contenido
         </a>
       
@@ -409,6 +409,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../mdns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Descubrimiento de puertos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../android-10/" class="md-nav__link">
         
   
@@ -492,10 +519,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#mdns-svc" class="md-nav__link">
+  <a href="#auto-fill" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Servicio mDNS
+        Rellenar automáticamente el código y los puertos
       
     </span>
   </a>
@@ -506,12 +533,12 @@
   <a href="#pair" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Emparejamiento ADB / Conectando
+        Emparejamiento/conexión ADB
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Emparejamiento ADB / Conectando">
+    <nav class="md-nav" aria-label="Emparejamiento/conexión ADB">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -586,10 +613,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -607,8 +634,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -670,6 +697,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -685,10 +716,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
             
   
   
@@ -706,8 +737,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -808,6 +839,34 @@
   
   
     <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/PrivacyX" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PrivacidadX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="https://github.com/mirfatif/Backopier" class="md-nav__link">
         
   
@@ -816,6 +875,34 @@
     
   
     Backopier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/mirfatif/AdbPairingHelper" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ayuda de emparejamiento ADB
   
 
     
@@ -862,10 +949,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
             
   
   
@@ -883,8 +970,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -961,19 +1048,19 @@
 <p>¿Utilizando Android 10 o versiones anteriores? Sigue la guía <a href="../android-10/">Android 10</a>.</p>
 </div>
 <p>En Android 11 o superior, es posible activar la depuración inalámbrica sin conectarse a un ordenador. Hay una opción integrada para activar la <strong>depuración inalámbrica</strong> (sobre Wi-Fi).</p>
-<h2 id="mdns-svc">Servicio mDNS<a class="headerlink" href="#mdns-svc" title="Permanent link">&para;</a></h2>
-<p>Android tiene un servicio llamado <code>mDNS</code> (multi-cast Domain Name System) que facilita el descubrimiento de servicios en la red local. <code>adb</code> confía en este servicio para descubrir y conectarse automáticamente a los dispositivos una vez que estén emparejados.</p>
-<p>Si el servicio <code>mDNS</code> funciona correctamente, no es necesario introducir manualmente los puertos de emparejamiento y conexión, sino <strong>solo el código de emparejamiento</strong>. La aplicación descubre automáticamente los puertos usando el servicio <code>mDNS</code>.</p>
-<p>Si el servicio <code>mDNS</code> no funciona en tu dispositivo, puedes probar algunas cosas:</p>
-<ul>
-<li>Deshabilitar la fuerza de <strong>depuración inalámbrica</strong> (y <strong>depuración USB</strong>) inicia el servicio <code>mdnsd</code> (que no puede hacerse manualmente sin root).</li>
-<li>Forzar la detención de la aplicación recrea los escuchadores de difusión <code>mDNS</code>.</li>
-</ul>
 <div class="admonition note">
 <p class="admonition-title">Nota</p>
 <p>Antes de continuar, asegúrate de que has habilitado las <a href="../dev-opts/">Opciones de Desarrollador</a>.</p>
 </div>
-<h2 id="pair">Emparejamiento ADB / Conectando<a class="headerlink" href="#pair" title="Permanent link">&para;</a></h2>
+<h2 id="auto-fill">Rellenar automáticamente el código y los puertos<a class="headerlink" href="#auto-fill" title="Permanent link">&para;</a></h2>
+<p>Introducir manualmente el código de emparejamiento, emparejar el puerto, y luego el puerto de conexión es un dolor. Si <a href="../mdns/">Port Discovery</a> está funcionando, no es necesario que ingreses los puertos manualmente. Pero todavía queda el código de emparejamiento. Al hacer uso de la función de accesibilidad de Android, intentamos automatizar este paso para usted. Puede que desee habilitar la accesibilidad antes de realizar los siguientes pasos:</p>
+<video class="media" controls muted>
+    <source src="../../img/enable-accessibility.mp4" type="video/webm">
+    Enable accessibility for pairing code auto-fill
+</video>
+
+<p>Si la aplicación no utiliza la función de accesibilidad (posiblemente porque puede violar la <a href="https://support.google.com/googleplay/android-developer/answer/16909972#accessibility">política Play Story</a>), puedes recibir ayuda de la aplicación <a href="https://github.com/mirfatif/AdbPairingHelper">ADB Parejing Helper</a> .</p>
+<h2 id="pair">Emparejamiento/conexión ADB<a class="headerlink" href="#pair" title="Permanent link">&para;</a></h2>
 <p>Activa la <strong>depuración inalámbrica</strong> en las opciones de desarrollador, y también comprueba el <strong>tiempo de espera de autorización ADB</strong> para evitar repetir los pasos de emparejamiento una y otra vez.</p>
 <p><img alt="Puerto de conexión ADB inalámbrica" class="media" src="../../img/adb-in-dev-opts-11.webp" /></p>
 <p>Es un proceso de 2 pasos:</p>
@@ -987,46 +1074,44 @@
 <h3 id="pair-svc">Método de emparejamiento 1: Notificación<a class="headerlink" href="#pair-svc" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Conecte su dispositivo a una red Wi-Fi.</li>
-<li>Abre la aplicación y pulsa <strong>Acceso ADB</strong><sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. Bajo la opción de emparejamiento 1, pulse <em>"Mostrar notificación"</em> para iniciar el servicio de emparejamiento. Aparece una notificación.</li>
+<li>Abre la aplicación y pulsa <strong>Acceso ADB</strong>. Selecciona la opción <em>"Emparejar y conectar con notificación"</em> en la parte superior. Aparece una notificación.</li>
+<li>Abrir <em>"Opciones de desarrollador"</em>.</li>
 <li>Habilitar la <strong>depuración inalámbrica</strong> en las opciones de desarrollador.</li>
 <li>Abre la pantalla de <strong>depuración inalámbrica</strong> y pulsa en <em>Emparejar el dispositivo con el código de emparejamiento"</em>.</li>
 <li>Tenga en cuenta el (1) <strong>número de puerto de emparejamiento</strong>, (2) <strong>código de emparejamiento</strong>, y (3) <strong>número de puerto de conexión</strong>.</li>
 <li>Introduzca los 3 parámetros en la notificación uno por uno según lo solicitado. Pulse Intro / Enviar botón en la notificación después de introducir cada valor.</li>
 </ul>
 <p>El emparejamiento se realiza después de introducir ambos parámetros de emparejamiento. Mientras la conexión se realiza tan pronto como se introduce el puerto de conexión.</p>
-<div class="admonition info">
-<p class="admonition-title">Información</p>
-<p>No se le pedirá que introduzca el emparejamiento y los puertos de conexión si <a href="#mdns-svc">mDNS service</a> está funcionando correctamente.</p>
-</div>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-svc.mp4" type="video/webm">
+    <source src="../../img/android-11-pair-connect-notif-manual.mp4" type="video/webm">
     Android 11 ADB Pairing Guide
 </video>
 
-<p>Si <a href="https://github.com/mirfatif/AdbPairingHelper">ADB Parejing Helper</a> la aplicación está instalada y se concede permiso de accesibilidad, no es necesario introducir manualmente el código de emparejamiento:</p>
+<p>Si <a href="#auto-fill">Auto-Fill</a> está funcionando, no es necesario introducir el código y los puertos manualmente:</p>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-svc-helper.mp4" type="video/webm">
-    Android 11 ADB Pairing Guide with Pairing Helper app
+    <source src="../../img/android-11-pair-connect-notif-auto.mp4" type="video/webm">
+    Android 11 ADB Pairing Guide
 </video>
 
 <h3 id="pair-screen">Método de emparejamiento 2: Pantalla dividida<a class="headerlink" href="#pair-screen" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Conecte su dispositivo a una red Wi-Fi.</li>
-<li>Abre la aplicación y pulsa <strong>Acceso ADB</strong><sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. Pulse el botón <em>"Abrir opciones de desarrollador"</em> para abrir lo mismo.</li>
+<li>Abre la aplicación y pulsa <strong>Acceso ADB</strong>. Seleccione la opción <em>"Emparejar y conectar con la pantalla dividida"</em> en la parte superior.</li>
+<li>Abre <em>"Opciones de desarrollador"</em> en modo <a href="https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode#split-screen_mode">Split-Screen</a> para que la aplicación y las opciones de desarrollo se abran lateralmente.</li>
 <li>Habilitar la <strong>depuración inalámbrica</strong> en las opciones de desarrollador.</li>
 <li>Abre la pantalla de <strong>depuración inalámbrica</strong> y pulsa en <em>Emparejar el dispositivo con el código de emparejamiento"</em>.</li>
 <li>Tenga en cuenta el (1) <strong>número de puerto de emparejamiento</strong>, (2) <strong>código de emparejamiento</strong>, y (3) <strong>número de puerto de conexión</strong>.</li>
-<li>Cambiar a <a href="https://developer.android.com/develop/ui/compose/layouts/adaptive/support-multi-window-mode#split-screen_mode">Split-Screen</a> para abrir simultáneamente la aplicación y las opciones de desarrollador.</li>
-<li>En la aplicación, desplácese a la opción de emparejamiento 2.</li>
-<li>Introduzca el código de emparejamiento y el puerto, y pulse el botón <em>"Emparejar"</em>. El emparejamiento se realiza.</li>
-<li>Después del emparejamiento exitoso, se abre la sección de conexión. Introduzca el puerto de conexión y pulse el botón <em>"Conectar"</em>. Conexión realizada.</li>
+<li>Introduzca el código y el puerto de emparejamiento en la aplicación. Presione Enter después de introducir cada valor. El emparejamiento se realiza.</li>
+<li>Después de emparejar con éxito, ingrese el puerto de conexión y presione Intro. Conexión realizada.</li>
 </ul>
-<div class="admonition info">
-<p class="admonition-title">Información</p>
-<p>No es necesario introducir manualmente los puertos de emparejamiento y conexión si <a href="#mdns-svc">mDNS service</a> está funcionando correctamente. Estos campos se completan automáticamente.</p>
-</div>
 <video class="media" controls muted>
-    <source src="../../img/android-11-pair-screen.mp4" type="video/webm">
+    <source src="../../img/android-11-pair-connect-split-manual.mp4" type="video/webm">
+    Android 11 ADB Pairing Guide
+</video>
+
+<p>Si <a href="#auto-fill">Auto-Fill</a> está funcionando, no es necesario introducir el código y los puertos manualmente:</p>
+<video class="media" controls muted>
+    <source src="../../img/android-11-pair-connect-split-auto.mp4" type="video/webm">
     Android 11 ADB Pairing Guide
 </video>
 
@@ -1048,14 +1133,6 @@
 </ol>
 <p>Ahora, después de cada emparejamiento, puedes desactivar la <strong>depuración inalámbrica</strong> y dejar la <strong>depuración USB</strong> activada.</p>
 <p>Un beneficio adicional de la segunda aproximación es que incluso si apagas la <strong>depuración USB</strong>, simplemente actívalo y la aplicación debería conectarse al ADB. No se requiere ningún re-emparejamiento a menos que reinicie el dispositivo. Se debe a que la configuración TCP/IP (propiedad del sistema: <code>service.adb.tcp.port</code>) no se reinicia cuando se deshabilita la <strong>depuración USB</strong>. Ver más detalles <a href="https://android.stackexchange.com/a/232083/218526">here</a>.</p>
-<div class="footnote">
-<hr />
-<ol>
-<li id="fn:1">
-<p>Si <strong>ADB Access</strong> no es visible en el menú de cajón, mantén pulsado el icono/etiqueta de la aplicación (en el cajón), a menos que aparezca la casilla ADB Access.&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
-</li>
-</ol>
-</div>
 
 
 
